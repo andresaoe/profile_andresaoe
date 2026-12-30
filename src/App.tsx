@@ -118,11 +118,11 @@ function App() {
   }
 
   return (
-    <div className="min-h-dvh bg-slate-950 text-slate-100">
-      <div className="pointer-events-none fixed inset-0 bg-[radial-gradient(1200px_circle_at_20%_-10%,rgba(56,189,248,0.20),transparent_60%),radial-gradient(900px_circle_at_85%_10%,rgba(167,139,250,0.18),transparent_55%),radial-gradient(700px_circle_at_40%_110%,rgba(34,197,94,0.12),transparent_55%)]" />
+    <div className="min-h-dvh bg-olive-950 text-slate-100">
+      <div className="pointer-events-none fixed inset-0 bg-[radial-gradient(1200px_circle_at_20%_-10%,rgba(127,145,78,0.20),transparent_60%),radial-gradient(900px_circle_at_85%_10%,rgba(77,94,48,0.18),transparent_55%),radial-gradient(700px_circle_at_40%_110%,rgba(98,117,59,0.12),transparent_55%)]" />
 
       <div className="relative mx-auto max-w-6xl px-4 py-8 sm:py-10">
-        <header className="sticky top-0 z-30 -mx-4 mb-8 border-b border-white/10 bg-slate-950/80 px-4 py-3 backdrop-blur">
+        <header className="sticky top-0 z-30 -mx-4 mb-8 border-b border-white/10 bg-olive-950/80 px-4 py-3 backdrop-blur">
           <div className="flex items-center justify-between gap-4">
             <div className="flex items-center gap-3">
               <div className="h-8 w-8 overflow-hidden rounded-full ring-1 ring-white/10">
@@ -144,7 +144,7 @@ function App() {
                 <a
                   key={s.id}
                   href={`#${s.id}`}
-                  className="rounded-md px-3 py-2 text-sm font-medium text-slate-300 hover:bg-white/5 hover:text-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sky-400"
+                  className="rounded-md px-3 py-2 text-sm font-medium text-slate-300 hover:bg-white/5 hover:text-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-olive-300"
                 >
                   {s.label}
                 </a>
@@ -152,7 +152,7 @@ function App() {
             </nav>
             <button
               type="button"
-              className="inline-flex items-center justify-center rounded-md border border-white/10 bg-white/5 px-3 py-2 text-sm font-medium text-slate-200 hover:bg-white/10 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sky-400 md:hidden"
+              className="inline-flex items-center justify-center rounded-md border border-white/10 bg-white/5 px-3 py-2 text-sm font-medium text-slate-200 hover:bg-white/10 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-olive-300 md:hidden"
               aria-expanded={navOpen}
               aria-controls="mobile-nav"
               onClick={() => setNavOpen((prev) => !prev)}
@@ -190,7 +190,7 @@ function App() {
               <a
                 key={s.id}
                 href={`#${s.id}`}
-                className="rounded-md px-3 py-2 text-sm font-medium text-slate-300 hover:bg-white/5 hover:text-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sky-400"
+                className="rounded-md px-3 py-2 text-sm font-medium text-slate-300 hover:bg-white/5 hover:text-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-olive-300"
                 onClick={() => setNavOpen(false)}
               >
                 {s.label}
@@ -204,7 +204,7 @@ function App() {
             <div className="rounded-2xl border border-white/10 bg-white/5 p-5 sm:p-6">
               <div className="relative mb-4 w-fit">
                 <div className="rounded-2xl bg-gradient-to-br from-amber-200 via-yellow-500 to-amber-300 p-[2px]">
-                  <div className="rounded-[14px] bg-slate-950/60 p-1">
+                  <div className="rounded-[14px] bg-olive-950/60 p-1">
                     <img
                       src={profile.avatar.src}
                       alt={profile.avatar.alt}
@@ -216,7 +216,7 @@ function App() {
                     />
                   </div>
                 </div>
-                <div className="pointer-events-none absolute -bottom-2 right-0 rounded-lg bg-slate-950 px-2 py-1 text-xs font-semibold text-fuchsia-400 ring-1 ring-fuchsia-400/40">
+                <div className="pointer-events-none absolute -bottom-2 right-0 rounded-lg bg-olive-950 px-2 py-1 text-xs font-semibold text-olive-300 ring-1 ring-olive-400/40">
                   Premium
                 </div>
               </div>
@@ -259,7 +259,7 @@ function App() {
               <div className="mt-7 flex gap-3">
                 <a
                   href="#skills"
-                  className="rounded-lg bg-sky-400 px-4 py-2 text-sm font-semibold text-slate-950 hover:bg-sky-300"
+                  className="rounded-lg bg-olive-400 px-4 py-2 text-sm font-semibold text-olive-950 hover:bg-olive-300"
                 >
                   Habilidades
                 </a>
@@ -275,7 +275,7 @@ function App() {
 
           <main className="min-w-0">
             <section id="hero" className="rounded-2xl border border-white/10 bg-white/5 p-6 md:p-8">
-              <p className="text-sm font-medium text-sky-300">Portafolio · Hoja de vida</p>
+              <p className="text-sm font-medium text-olive-300">Portafolio · Hoja de vida</p>
               <h1 className="mt-3 text-2xl font-semibold tracking-tight text-white sm:text-3xl md:text-4xl">
                 {profile.role}
               </h1>
@@ -284,10 +284,10 @@ function App() {
               </p>
               <div className="mt-5 grid gap-3 text-justify text-sm leading-relaxed text-slate-300 md:text-base">
                 <p>
-                  Puedo participar en el ciclo completo de un producto web: análisis de necesidades, construcción de
-                  interfaces con React y TypeScript, desarrollo e integración de APIs, trabajo con bases de datos,
-                  pruebas y despliegue. Uso herramientas como Git/GitHub, Tailwind CSS, Vite y Supabase, eligiendo el
-                  enfoque según los objetivos y el alcance del proyecto.
+                  Mi trabajo en desarrollo web abarca la implementación de interfaces y funcionalidades, la integración
+                  de APIs y datos, y tareas de prueba y despliegue. En mis proyectos utilizo React, TypeScript, Tailwind
+                  CSS, Vite, Git/GitHub y Supabase, adaptando las herramientas al alcance y los objetivos de cada
+                  producto.
                 </p>
                 <p>
                   Mantengo formación continua en tecnologías de nube y TI. Mi portafolio incluye servicios de AWS
@@ -344,17 +344,17 @@ function App() {
                   </p>
                 </div>
                 <div className="mt-5 grid gap-3 md:grid-cols-3">
-                  <div className="rounded-xl border border-white/10 bg-slate-950/40 p-4">
+                  <div className="rounded-xl border border-white/10 bg-olive-950/40 p-4">
                     <div className="text-sm font-semibold text-white">Enfoque</div>
                     <div className="mt-2 text-sm text-slate-300">Soluciones web y aprendizaje de nuevas tecnologías.</div>
                   </div>
-                  <div className="rounded-xl border border-white/10 bg-slate-950/40 p-4">
+                  <div className="rounded-xl border border-white/10 bg-olive-950/40 p-4">
                     <div className="text-sm font-semibold text-white">Calidad</div>
                     <div className="mt-2 text-sm text-slate-300">
                       Accesibilidad, testing y performance.
                     </div>
                   </div>
-                  <div className="rounded-xl border border-white/10 bg-slate-950/40 p-4">
+                  <div className="rounded-xl border border-white/10 bg-olive-950/40 p-4">
                     <div className="text-sm font-semibold text-white">Colaboración</div>
                     <div className="mt-2 text-sm text-slate-300">Comunicación clara y entregas iterativas.</div>
                   </div>
@@ -367,7 +367,7 @@ function App() {
               <ol className="mt-4 grid gap-4 border-l border-white/10 pl-5 sm:pl-6">
                 {profile.experience.map((e) => (
                   <li key={`${e.role}-${e.period}`} className="relative">
-                    <span className="absolute -left-[25px] top-1.5 h-3 w-3 rounded-full border border-white/20 bg-sky-300/80 sm:-left-[29px]" />
+                    <span className="absolute -left-[25px] top-1.5 h-3 w-3 rounded-full border border-white/20 bg-olive-300/80 sm:-left-[29px]" />
                     <div className="rounded-2xl border border-white/10 bg-white/5 p-5 text-justify sm:p-6">
                       <div className="flex flex-wrap items-baseline justify-between gap-2">
                         <div>
@@ -400,7 +400,7 @@ function App() {
                 {profile.studies.map((s) => (
                   <Fragment key={`${s.title}-${s.period}`}>
                     <li className="relative">
-                      <span className="absolute -left-[25px] top-1.5 h-3 w-3 rounded-full border border-white/20 bg-violet-300/80 sm:-left-[29px]" />
+                      <span className="absolute -left-[25px] top-1.5 h-3 w-3 rounded-full border border-white/20 bg-olive-500/80 sm:-left-[29px]" />
                       <div className="rounded-2xl border border-white/10 bg-white/5 p-5 text-justify sm:p-6">
                         <div className="flex flex-wrap items-baseline justify-between gap-2">
                           <h3 className="text-base font-semibold text-white">{s.title}</h3>
@@ -452,7 +452,7 @@ function App() {
                     ) : null}
                     {s.title === 'Cursos' && educationBadges.length ? (
                       <li className="relative">
-                        <span className="absolute -left-[25px] top-1.5 h-3 w-3 rounded-full border border-white/20 bg-emerald-300/80 sm:-left-[29px]" />
+                        <span className="absolute -left-[25px] top-1.5 h-3 w-3 rounded-full border border-white/20 bg-olive-300/80 sm:-left-[29px]" />
                         <div className="rounded-2xl border border-white/10 bg-white/5 p-5 text-justify sm:p-6">
                           <div className="text-base font-semibold text-white">Insignias obtenidas</div>
                           <div className="mt-3 flex flex-wrap items-center gap-3">
@@ -462,13 +462,13 @@ function App() {
                                 frame === 'purple'
                                   ? 'inline-flex rounded-2xl bg-gradient-to-br from-violet-300 via-fuchsia-500 to-violet-300 p-[2px] transition hover:from-violet-200 hover:via-fuchsia-400 hover:to-violet-200 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-violet-300'
                                   : frame === 'blue'
-                                    ? 'inline-flex rounded-2xl bg-gradient-to-br from-sky-300 via-blue-500 to-sky-300 p-[2px] transition hover:from-sky-200 hover:via-blue-400 hover:to-sky-200 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sky-300'
+                                    ? 'inline-flex rounded-2xl bg-gradient-to-br from-olive-300 via-olive-600 to-olive-300 p-[2px] transition hover:from-olive-200 hover:via-olive-500 hover:to-olive-200 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-olive-300'
                                     : 'inline-flex rounded-2xl bg-gradient-to-br from-amber-200 via-yellow-500 to-amber-300 p-[2px] transition hover:from-amber-100 hover:via-yellow-400 hover:to-amber-200 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-amber-300'
 
                               const isOpen = activeBadgeSrc === b.src
 
                               const content = (
-                                <span className="rounded-[14px] bg-slate-950/60 p-1">
+                                <span className="rounded-[14px] bg-olive-950/60 p-1">
                                   <img
                                     src={b.src}
                                     alt={b.alt}
@@ -480,7 +480,7 @@ function App() {
 
                               const tooltip = isOpen ? (
                                 <div className="pointer-events-none absolute left-1/2 top-0 z-20 w-72 max-w-[calc(100vw-2rem)] -translate-x-1/2 -translate-y-full pb-2">
-                                  <div className="rounded-xl border border-white/10 bg-slate-950 px-3 py-2 text-xs leading-relaxed text-slate-100 shadow-lg">
+                                  <div className="rounded-xl border border-white/10 bg-olive-950 px-3 py-2 text-xs leading-relaxed text-slate-100 shadow-lg">
                                     {b.howToEarn}
                                   </div>
                                 </div>
@@ -625,7 +625,7 @@ function App() {
                         maxLength={80}
                         value={contactName}
                         onChange={(e) => setContactName(e.target.value)}
-                        className="h-11 rounded-lg border border-white/10 bg-slate-950/40 px-3 text-slate-100 outline-none placeholder:text-slate-500 focus:border-sky-300"
+                        className="h-11 rounded-lg border border-white/10 bg-olive-950/40 px-3 text-slate-100 outline-none placeholder:text-slate-500 focus:border-olive-300"
                         placeholder="Tu nombre"
                         autoComplete="name"
                         disabled={false}
@@ -640,7 +640,7 @@ function App() {
                       maxLength={254}
                       value={contactEmail}
                       onChange={(e) => setContactEmail(e.target.value)}
-                      className="h-11 rounded-lg border border-white/10 bg-slate-950/40 px-3 text-slate-100 outline-none placeholder:text-slate-500 focus:border-sky-300"
+                      className="h-11 rounded-lg border border-white/10 bg-olive-950/40 px-3 text-slate-100 outline-none placeholder:text-slate-500 focus:border-olive-300"
                       placeholder="tu@email.com"
                       autoComplete="email"
                       inputMode="email"
@@ -657,7 +657,7 @@ function App() {
                     maxLength={2000}
                     value={contactMessage}
                     onChange={(e) => setContactMessage(e.target.value)}
-                    className="min-h-28 rounded-lg border border-white/10 bg-slate-950/40 px-3 py-3 text-slate-100 outline-none placeholder:text-slate-500 focus:border-sky-300"
+                    className="min-h-28 rounded-lg border border-white/10 bg-olive-950/40 px-3 py-3 text-slate-100 outline-none placeholder:text-slate-500 focus:border-olive-300"
                     placeholder="Cuéntame en qué puedo ayudarte…"
                     disabled={false}
                   />
@@ -667,7 +667,7 @@ function App() {
                     <div className="flex flex-wrap items-center gap-3">
                       <button
                         type="submit"
-                        className="rounded-lg bg-sky-400 px-4 py-2 text-sm font-semibold text-slate-950 hover:bg-sky-300 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sky-400"
+                        className="rounded-lg bg-olive-400 px-4 py-2 text-sm font-semibold text-olive-950 hover:bg-olive-300 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-olive-300"
                       >
                         Enviar (App por defecto)
                       </button>
@@ -678,7 +678,7 @@ function App() {
                         <button
                           type="button"
                           onClick={() => openEmailClient('gmail')}
-                          className="flex items-center gap-2 rounded-lg border border-white/10 bg-white/5 px-3 py-2 text-sm font-medium text-slate-200 hover:bg-white/10 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sky-400"
+                          className="flex items-center gap-2 rounded-lg border border-white/10 bg-white/5 px-3 py-2 text-sm font-medium text-slate-200 hover:bg-white/10 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-olive-300"
                           title="Abrir en Gmail"
                         >
                           <BrandIcon name="Gmail" className="h-4 w-4" />
@@ -687,7 +687,7 @@ function App() {
                         <button
                           type="button"
                           onClick={() => openEmailClient('outlook')}
-                          className="flex items-center gap-2 rounded-lg border border-white/10 bg-white/5 px-3 py-2 text-sm font-medium text-slate-200 hover:bg-white/10 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sky-400"
+                          className="flex items-center gap-2 rounded-lg border border-white/10 bg-white/5 px-3 py-2 text-sm font-medium text-slate-200 hover:bg-white/10 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-olive-300"
                           title="Abrir en Outlook"
                         >
                           <BrandIcon name="Outlook" className="h-4 w-4" />
@@ -696,7 +696,7 @@ function App() {
                         <button
                           type="button"
                           onClick={() => openEmailClient('yahoo')}
-                          className="flex items-center gap-2 rounded-lg border border-white/10 bg-white/5 px-3 py-2 text-sm font-medium text-slate-200 hover:bg-white/10 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sky-400"
+                          className="flex items-center gap-2 rounded-lg border border-white/10 bg-white/5 px-3 py-2 text-sm font-medium text-slate-200 hover:bg-white/10 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-olive-300"
                           title="Abrir en Yahoo"
                         >
                           <BrandIcon name="Yahoo" className="h-4 w-4" />
