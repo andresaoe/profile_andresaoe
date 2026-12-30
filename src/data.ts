@@ -280,7 +280,7 @@ export const profile: Profile = {
     alt: 'Foto de perfil de Andres Osorio',
   },
   summary:
-    'Desarrollador web Full Stack con experiencia independiente en diseño, desarrollo y mantenimiento de aplicaciones. Integro trabajo frontend y backend con APIs y datos, junto con formación continua en sistemas, redes y nube, para aportar soluciones acordes a cada necesidad.',
+    'Desde 2009 trabajo de manera independiente en el diseño, desarrollo y mantenimiento de soluciones web. A lo largo de este recorrido he participado en la evolución de proyectos, desde entender sus necesidades hasta construir interfaces, integrar funcionalidades y mantener aplicaciones existentes. Complemento la experiencia práctica con formación continua en sistemas de información, redes y tecnologías cloud, y procuro elegir herramientas y enfoques que respondan al alcance, los objetivos y el contexto de cada producto.',
   languages: [
     { name: 'Español', level: 'Nativo' },
     { name: 'English', level: 'Intermedio' },

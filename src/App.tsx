@@ -279,10 +279,8 @@ function App() {
               <h1 className="mt-3 text-2xl font-semibold tracking-tight text-white sm:text-3xl md:text-4xl">
                 {profile.role}
               </h1>
-              <p className="mt-4 max-w-prose text-justify text-sm leading-relaxed text-slate-300 md:text-base">
-                {profile.summary}
-              </p>
-              <div className="mt-5 grid gap-3 text-justify text-sm leading-relaxed text-slate-300 md:text-base">
+              <div className="mt-4 grid gap-3 text-justify text-sm leading-relaxed text-slate-300 md:text-base">
+                <p>{profile.summary}</p>
                 <p>
                   Mi trabajo en desarrollo web abarca la implementación de interfaces y funcionalidades, la integración
                   de APIs y datos, y tareas de prueba y despliegue. En mis proyectos utilizo React, TypeScript, Tailwind
