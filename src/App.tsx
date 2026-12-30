@@ -284,16 +284,21 @@ function App() {
               </p>
               <div className="mt-5 grid gap-3 text-justify text-sm leading-relaxed text-slate-300 md:text-base">
                 <p>
-                  Como desarrollador web moderno trabajo con React y TypeScript para construir interfaces rápidas y
-                  mantenibles, usando Tailwind CSS y Vite para una experiencia de desarrollo ágil. Versiono y colaboro
-                  con Git/GitHub, integro Supabase para autenticación y bases de datos, y despliego en Vercel con flujos
-                  de CI/CD para entregar cambios de forma segura; además, consumo e integro APIs, cuido performance y
-                  accesibilidad, y aplico buenas prácticas de testing cuando el proyecto lo requiere.
+                  Puedo participar en el ciclo completo de un producto web: análisis de necesidades, construcción de
+                  interfaces con React y TypeScript, desarrollo e integración de APIs, trabajo con bases de datos,
+                  pruebas y despliegue. Uso herramientas como Git/GitHub, Tailwind CSS, Vite y Supabase, eligiendo el
+                  enfoque según los objetivos y el alcance del proyecto.
                 </p>
                 <p>
-                  Trabajo con Trae AI dentro del IDE para acelerar el ciclo completo: exploración del código, ajustes de
-                  UI, ejecución de comandos, validación con diagnósticos y pruebas rápidas en preview. Esto me permite
-                  iterar rápido sin sacrificar calidad.
+                  Mantengo formación continua en tecnologías de nube y TI. Mi portafolio incluye servicios de AWS
+                  (EC2, S3, Lambda e IAM), Microsoft Azure (App Service, Functions, Storage y Entra ID) y Google Cloud,
+                  además de Docker y flujos CI/CD. Mi formación documentada incluye servicios cloud de Azure; sigo
+                  ampliando y aplicando estos conocimientos según las necesidades de cada solución.
+                </p>
+                <p>
+                  También utilizo asistentes de desarrollo con IA —como Trae AI, GitHub Copilot y ChatGPT— para apoyar
+                  la exploración del código, la generación de alternativas y la depuración. Reviso y valido los cambios
+                  antes de integrarlos, manteniendo el criterio técnico y la calidad bajo control.
                 </p>
               </div>
 
@@ -324,25 +329,24 @@ function App() {
               <div className="mt-4 rounded-2xl border border-white/10 bg-white/5 p-5 sm:p-6">
                 <div className="mt-4 grid gap-3 text-justify text-sm leading-relaxed text-slate-300 md:text-base">
                   <p>
-                    Me destaco por la comunicación clara, responsabilidad, mentalidad de mejora continua y trabajo en
-                    equipo. Me adapto rápido a nuevos retos, priorizo bien y mantengo un enfoque orientado a resultados.
+                    Aporto comunicación clara, responsabilidad, aprendizaje continuo y colaboración. Me adapto a nuevos
+                    retos, aclaro requerimientos y organizo el trabajo para avanzar hacia resultados verificables.
                   </p>
                   <p>
-                    Como desarrollador web moderno, combino buenas prácticas de ingeniería (componentización, tipado
-                    estricto, manejo de estado, accesibilidad y performance) con herramientas de IA para acelerar la
-                    entrega sin perder control sobre la calidad.
+                    Mi experiencia en desarrollo web se complementa con formación en sistemas de información, redes y
+                    servicios cloud. Puedo colaborar en sitios, aplicaciones, APIs e integraciones, y aprender el stack
+                    específico que requiera cada equipo o producto.
                   </p>
                   <p>
-                    Con Trae AI, optimizo el flujo diario: diseño de UI, refactors guiados, búsqueda de contexto en el
-                    código, validación rápida y resolución de bugs. La IA me ayuda a iterar más rápido, proponer
-                    alternativas y detectar inconsistencias, mientras yo mantengo la arquitectura, los estándares y la
-                    revisión final.
+                    Uso herramientas modernas de desarrollo y asistentes de IA como apoyo al trabajo, sin sustituir la
+                    revisión técnica. Priorizo interfaces accesibles, código mantenible, pruebas pertinentes y entregas
+                    iterativas.
                   </p>
                 </div>
                 <div className="mt-5 grid gap-3 md:grid-cols-3">
                   <div className="rounded-xl border border-white/10 bg-slate-950/40 p-4">
                     <div className="text-sm font-semibold text-white">Enfoque</div>
-                    <div className="mt-2 text-sm text-slate-300">Frontend moderno y DX sólida.</div>
+                    <div className="mt-2 text-sm text-slate-300">Soluciones web y aprendizaje de nuevas tecnologías.</div>
                   </div>
                   <div className="rounded-xl border border-white/10 bg-slate-950/40 p-4">
                     <div className="text-sm font-semibold text-white">Calidad</div>
@@ -564,7 +568,7 @@ function App() {
                     </div>
                     <div className="mt-3 flex flex-wrap gap-2">
                       {g.items.map((name) => {
-                        const isTraeAi = g.title === 'Inteligencias artificiales' && name === 'Trae AI'
+                        const isTraeAi = name === 'Trae AI'
                         const className = isTraeAi
                           ? 'inline-flex items-center gap-2 rounded-full border border-fuchsia-400/35 bg-fuchsia-500/10 px-3 py-1.5 text-xs font-semibold text-fuchsia-300'
                           : 'inline-flex items-center gap-2 rounded-full border border-white/10 bg-white/5 px-3 py-1.5 text-xs text-slate-200 hover:bg-white/10'

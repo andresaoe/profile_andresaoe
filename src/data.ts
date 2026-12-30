@@ -118,6 +118,10 @@ export const simpleIconByName: Record<string, SimpleIconSpec> = {
   Gradle: { slug: 'gradle' },
   GitHub: { slug: 'github', darkModeColor: 'fff' },
   'VS Code': { slug: 'visualstudiocode' },
+  Python: { slug: 'python' },
+  AWS: { slug: 'amazonaws' },
+  Cisco: { slug: 'cisco' },
+  'Google Cloud': { slug: 'googlecloud' },
   Postman: { slug: 'postman' },
   Figma: { slug: 'figma' },
   ESLint: { slug: 'eslint' },
@@ -138,7 +142,6 @@ export const simpleIconByName: Record<string, SimpleIconSpec> = {
   LinkedIn: { slug: 'linkedin' },
   'Sublime Text': { slug: 'sublimetext' },
   Azure: { slug: 'microsoftazure' },
-  Amazon: { slug: 'amazon', darkModeColor: 'fff' },
   Blogger: { slug: 'blogger' },
   Gmail: { slug: 'gmail' },
   Outlook: { slug: 'microsoftoutlook' },
@@ -183,7 +186,7 @@ export const modernTech = [
 export const skillGroups = [
   {
     title: 'Lenguajes',
-    items: ['HTML', 'CSS', 'JavaScript', 'TypeScript', 'PHP', 'SQL'],
+    items: ['HTML', 'CSS', 'JavaScript', 'TypeScript', 'Python', 'PHP', 'SQL'],
   },
   {
     title: 'Frontend',
@@ -198,11 +201,31 @@ export const skillGroups = [
     items: ['Supabase', 'PostgreSQL', 'MySQL', 'MongoDB', 'SQLite'],
   },
   {
-    title: 'Deploy y DevOps',
-    items: ['Vercel', 'Netlify', 'Docker', 'GitHub Actions', 'Nginx', 'Apache', 'CI/CD'],
+    title: 'Cloud, despliegue y DevOps',
+    items: [
+      'AWS',
+      'Azure',
+      'Google Cloud',
+      'EC2',
+      'S3',
+      'Lambda',
+      'IAM',
+      'App Service',
+      'Azure Functions',
+      'Azure Storage',
+      'Entra ID',
+      'Cloud Run',
+      'Vercel',
+      'Netlify',
+      'Docker',
+      'GitHub Actions',
+      'Nginx',
+      'Apache',
+      'CI/CD',
+    ],
   },
   {
-    title: 'Inteligencias artificiales',
+    title: 'Asistentes de desarrollo con IA',
     items: ['Trae AI', 'ChatGPT', 'Claude', 'GitHub Copilot', 'Gemini', 'Perplexity', 'Cursor'],
   },
   {
@@ -222,24 +245,15 @@ export const skillGroups = [
     ],
   },
   {
-    title: 'IDEs y herramientas',
+    title: 'Herramientas de desarrollo y colaboración',
     items: [
       'Git',
       'GitHub',
       'VS Code',
       'Trae IDE',
       'Sublime Text',
-      'Azure',
-      'Amazon',
-      'Blogger',
       'Postman',
       'Figma',
-      'ESLint',
-      'Prettier',
-      'Jest',
-      'Vitest',
-      'Cypress',
-      'Playwright',
       'npm',
       'pnpm',
       'Yarn',
@@ -248,21 +262,25 @@ export const skillGroups = [
     ],
   },
   {
-    title: 'Sistemas operativos',
-    items: ['Windows', 'Linux', 'macOS', 'Android'],
+    title: 'Pruebas y calidad',
+    items: ['ESLint', 'Prettier', 'Jest', 'Vitest', 'Cypress', 'Playwright'],
+  },
+  {
+    title: 'Redes y sistemas',
+    items: ['Windows', 'Linux', 'macOS', 'Android', 'Cisco', 'LAN/WAN'],
   },
 ] as const
 
 export const profile: Profile = {
   name: 'Andres Osorio',
-  role: 'Desarrollador Backend/Frontend (Fullstack)',
+  role: 'Desarrollador web Full Stack y profesional de TI',
   location: 'Colombia',
   avatar: {
     src: '/avatar.jpg',
     alt: 'Foto de perfil de Andres Osorio',
   },
   summary:
-    'Construyo productos web con React, TypeScript y buenas prácticas de UI/UX. Me enfoco en performance, accesibilidad y una experiencia de usuario clara.',
+    'Diseño y desarrollo soluciones web de principio a fin: interfaces accesibles, lógica de servidor, APIs, datos y despliegue. Combino mi experiencia independiente con formación continua en desarrollo, nube y redes para adaptarme al contexto y las necesidades de cada proyecto.',
   languages: [
     { name: 'Español', level: 'Nativo' },
     { name: 'English', level: 'Intermedio' },
@@ -277,27 +295,27 @@ export const profile: Profile = {
       place: 'Institución Universitaria Antonio José Camacho',
       period: '2009–Actualidad',
       description: [
-        'Ser Tecnólogo en Sistemas de Información de la UNICAMACHO es ser un experto en soluciones informáticas para las demandas actuales. Mi formación me capacita para:',
-        'Me destaco en roles como desarrollador de software, analista de sistemas o administrador de bases de datos. Además, poseo habilidades comunicativas, pensamiento crítico, trabajo en equipo y responsabilidad ética. Preparado para el mundo digital, ser Tecnólogo en Sistemas de Información es un recurso valioso en cualquier entorno laboral.',
+        'Formación en desarrollo de software, análisis de sistemas, bases de datos, redes y gestión de soluciones tecnológicas.',
+        'Enfoque en construir y mantener sistemas útiles, colaborar con equipos y resolver necesidades técnicas con criterio y responsabilidad.',
       ],
       bullets: [
-        'Desarrollar software personalizado.',
-        'Gestionar bases de datos con seguridad y eficiencia.',
-        'Participar en proyectos informáticos de impacto.',
-        'Administrar redes y sistemas con precisión.',
+        'Desarrollo y mantenimiento de aplicaciones web y móviles.',
+        'Diseño y consulta de bases de datos.',
+        'Fundamentos de redes, sistemas y seguridad.',
+        'Análisis de requerimientos y resolución de problemas.',
       ],
       details: ['Énfasis en Desarrollo Web y Móviles'],
       diploma: {
         title: 'Diplomado en redes Cisco CCNA',
         description:
-          'Profesional con diplomado en Redes Cisco CCNA, con sólidos conocimientos en fundamentos de redes, direccionamiento IP, subnetting, enrutamiento y conmutación, así como en protocolos de red y conceptos de seguridad básica. Capaz de instalar, configurar y diagnosticar redes LAN y WAN, garantizando conectividad, estabilidad y buen rendimiento de la infraestructura tecnológica. Con enfoque en la resolución de problemas, buenas prácticas y adaptación a entornos empresariales.',
+          'Formación en fundamentos de redes Cisco: direccionamiento IP, subnetting, enrutamiento, conmutación, protocolos y conceptos básicos de seguridad. Incluye conocimientos para comprender y diagnosticar escenarios de redes LAN y WAN.',
       },
       badges: [
         {
           src: 'https://images.credly.com/images/f4ccdba9-dd65-4349-baad-8f05df116443/CCNASRWE__1_.png',
           alt: 'Insignia CCNA: Switching, Routing & Wireless Essentials',
           howToEarn:
-            'Completar el curso “Switching, Routing, and Wireless Essentials” de Cisco (CCNA) y obtener este credencial; incluye actividades prácticas y laboratorios (por ejemplo, con Cisco Packet Tracer).',
+            'Insignia de Cisco por completar “Switching, Routing, and Wireless Essentials”, con actividades y laboratorios de redes.',
           href: 'https://www.credly.com/org/cisco/badge/ccna-switching-routing-and-wireless-essentials.1',
         },
         {
@@ -326,21 +344,21 @@ export const profile: Profile = {
       role: 'Freelance / Independiente',
       period: '2009-Actualidad',
       summary:
-        'Soy desarrollador web con formación en Tecnologías en Sistemas de Información desde 2009 y experiencia continua trabajando de manera independiente/freelance en el diseño, desarrollo y mantenimiento de aplicaciones web. He sido testigo y partícipe de la evolución del desarrollo web, desde arquitecturas tradicionales hasta enfoques modernos, aplicando tecnologías frontend y backend, gestión de bases de datos y buenas prácticas de programación. Complemento mi experiencia con formación constante a través de Platzi, Microsoft Learn, Azure y Cisco Networking Academy, fortaleciendo conocimientos en desarrollo web moderno, servicios en la nube, redes y seguridad. Me enfoco en crear soluciones web funcionales, escalables y orientadas al rendimiento, adaptadas a las necesidades del negocio y del usuario final.',
+        'Desde 2009 trabajo de forma independiente en diseño, desarrollo y mantenimiento de soluciones web. Mi experiencia abarca interfaces frontend, lógica backend, integración de APIs, bases de datos y publicación de sitios y aplicaciones. Complemento el trabajo práctico con formación continua en desarrollo moderno, servicios cloud, redes y seguridad. Puedo incorporarme a distintas etapas del ciclo de vida de un producto, entender sus requerimientos y elegir herramientas acordes con el alcance, el equipo y las necesidades del negocio.',
     },
   ],
   projects: [
     {
       name: 'Control de Nómina by @andresaoe',
       description:
-        'Este proyecto web es un dashboard tipo panel de control orientado a la gestión de nómina — es decir, a visualizar y administrar datos relacionados con mis pagos, mi información laboral y posiblemente el cálculo de salarios o seguimiento de períodos de pago, reportes mensuales y anuales, entre otras funciones.',
+        'Aplicación web de gestión de nómina con panel para consultar y organizar información de pagos y períodos laborales.',
       href: 'https://github.com/andresaoe/nomina_andresaoe',
       tags: ['React', 'TypeScript', 'Supabase', 'Vercel'],
     },
     {
       name: 'Control de Nómina: andresaoe',
       description:
-        'Este proyecto web es un dashboard tipo panel de control personal para el control de nómina, diseñada para registrar los días trabajados, las horas laboradas y los diferentes recargos (nocturnos, dominicales, festivos, etc.) calculando así un salario y sus reportes.',
+        'Panel personal para registrar jornadas, horas y recargos, calcular valores de nómina y consultar reportes.',
       href: 'https://github.com/andresaoe/mi-jornada-calculada',
       tags: ['Tailwind', 'UI', 'Lovable AI', 'Google dev'],
     },
