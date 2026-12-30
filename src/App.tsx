@@ -280,7 +280,7 @@ function App() {
                 {profile.role}
               </h1>
               <div className="mt-4 grid gap-3 text-justify text-sm leading-relaxed text-slate-300 md:text-base">
-                <p>{profile.summary}</p>
+                <p className="[text-align-last:justify]">{profile.summary}</p>
                 <p>
                   Mi trabajo en desarrollo web abarca la implementación de interfaces y funcionalidades, la integración
                   de APIs y datos, y tareas de prueba y despliegue. En mis proyectos utilizo React, TypeScript, Tailwind
